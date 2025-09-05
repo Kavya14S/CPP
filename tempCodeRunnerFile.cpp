@@ -1,0 +1,1 @@
+cout<<key.size()<<"\n"<<alphabets.size();

@@ -1,0 +1,16 @@
+#include <iostream>
+#include <array>
+using namespace std;
+int main(){
+    int data[] = {10,1,3,-4,7,5};
+    int sum=0,prod=1;
+    for(int i=0;i<6;i++){
+        for(int j=i+1;j<6;j++){
+            prod = data[i]*data[j];
+            sum+=prod;
+            prod = 1;
+        }
+    }
+    cout<<sum;
+    return 0;
+}
